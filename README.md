@@ -88,10 +88,11 @@ A self-checking testbench was developed to verify the following operations:
 **Simulation Result:** All the above testbench checks passed in the reported simulation run.
 
 ## Simulation Waveform
-
 The waveform below illustrates the FIFO control and data signals during simulation.
-
 ![Synchronous FIFO Simulation Waveform](docs/fifo_waveform.png)
+
+## Waveform
+![FIFO waveform](docs/waveform.png)
 
 *Waveform captured using EPWave.*
 
